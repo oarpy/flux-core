@@ -7,6 +7,10 @@ command line client, which prints everything as JSON, so the shell reads it from
 process instead of running scripts on a timer. It works on any compositor and needs only a session
 bus. The binary links only glibc.
 
+<p align="center">
+  <img src="docs/overview.svg" alt="The Flux shell, terminals and other apps talk to org.flux.Core on the session bus, whose objects read /proc and /sys, the compositor's socket, logind, NetworkManager, the Wayland clipboard, BlueZ and the screen time database" width="860">
+</p>
+
 ## Usage
 
 ```sh

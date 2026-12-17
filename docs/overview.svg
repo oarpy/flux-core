@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" font-family="Inter, 'Adwaita Sans', 'Segoe UI', system-ui, sans-serif">
+<title>flux-core: the shell and other clients on one side, the objects it serves on D-Bus, and where each reads its data</title>
+<defs><marker id="dot" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="6" markerHeight="6"><circle cx="3" cy="3" r="3" fill="#cba6f7"/></marker></defs>
+<rect width="1000" height="540" rx="18" fill="#14141f"/>
+<text x="30" y="44" font-size="12" font-weight="600" fill="#9399b2" letter-spacing="1.2">CLIENTS</text>
+<text x="350" y="44" font-size="12" font-weight="600" fill="#9399b2" letter-spacing="1.2">FLUX-CORE</text>
+<text x="712" y="44" font-size="12" font-weight="600" fill="#9399b2" letter-spacing="1.2">WHERE IT READS</text>
+<rect x="350" y="70" width="310" height="394" rx="14" fill="#1e1e2e" stroke="#313244"/>
+<text x="370" y="100" font-size="15" font-weight="600" fill="#cdd6f4">org.flux.Core</text>
+<text x="640" y="100" font-size="11" fill="#9399b2" text-anchor="end">session bus</text>
+<line x1="351" x2="659" y1="114" y2="114" stroke="#313244"/>
+<text x="370" y="132" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#cba6f7">/sysinfo</text>
+<text x="478" y="132" font-size="11.5" fill="#cdd6f4">CPU, memory, temperature, disk</text>
+<line x1="660" x2="704" y1="128" y2="128" stroke="#45475a" marker-end="url(#dot)"/>
+<text x="712" y="132" font-size="11.5" fill="#cdd6f4">/proc, and hwmon and thermal in /sys</text>
+<text x="370" y="170" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#cba6f7">/locks</text>
+<text x="478" y="170" font-size="11.5" fill="#cdd6f4">Caps Lock and Num Lock</text>
+<line x1="660" x2="704" y1="166" y2="166" stroke="#45475a" marker-end="url(#dot)"/>
+<text x="712" y="170" font-size="11.5" fill="#cdd6f4">LED events in /dev/input, or /sys/class/leds</text>
+<text x="370" y="208" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#cba6f7">/compositor</text>
+<text x="478" y="208" font-size="11.5" fill="#cdd6f4">workspaces, windows, layout</text>
+<line x1="660" x2="704" y1="204" y2="204" stroke="#45475a" marker-end="url(#dot)"/>
+<text x="712" y="208" font-size="11.5" fill="#cdd6f4">Sway, Niri, Mango and Umbriel sockets</text>
+<text x="370" y="246" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#cba6f7">/brightness</text>
+<text x="478" y="246" font-size="11.5" fill="#cdd6f4">percent and backend</text>
+<line x1="660" x2="704" y1="242" y2="242" stroke="#45475a" marker-end="url(#dot)"/>
+<text x="712" y="246" font-size="11.5" fill="#cdd6f4">/sys/class/backlight, logind, ddcutil</text>
+<text x="370" y="284" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#cba6f7">/network</text>
+<text x="478" y="284" font-size="11.5" fill="#cdd6f4">connectivity, IPv4, Wi-Fi</text>
+<line x1="660" x2="704" y1="280" y2="280" stroke="#45475a" marker-end="url(#dot)"/>
+<text x="712" y="284" font-size="11.5" fill="#cdd6f4">NetworkManager, rtnetlink, nl80211</text>
+<text x="370" y="322" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#cba6f7">/clipboard</text>
+<text x="478" y="322" font-size="11.5" fill="#cdd6f4">history, copy, pins</text>
+<line x1="660" x2="704" y1="318" y2="318" stroke="#45475a" marker-end="url(#dot)"/>
+<text x="712" y="322" font-size="11.5" fill="#cdd6f4">Wayland data-control, history.sqlite</text>
+<text x="370" y="360" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#cba6f7">/idle</text>
+<text x="478" y="360" font-size="11.5" fill="#cdd6f4">inhibitors, sleep and wake</text>
+<line x1="660" x2="704" y1="356" y2="356" stroke="#45475a" marker-end="url(#dot)"/>
+<text x="712" y="360" font-size="11.5" fill="#cdd6f4">a logind sleep delay inhibitor</text>
+<text x="370" y="398" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#cba6f7">/bluetooth</text>
+<text x="478" y="398" font-size="11.5" fill="#cdd6f4">pairing agent</text>
+<line x1="660" x2="704" y1="394" y2="394" stroke="#45475a" marker-end="url(#dot)"/>
+<text x="712" y="398" font-size="11.5" fill="#cdd6f4">BlueZ on the system bus</text>
+<text x="370" y="436" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#cba6f7">/screentime</text>
+<text x="478" y="436" font-size="11.5" fill="#cdd6f4">time per focused app</text>
+<line x1="660" x2="704" y1="432" y2="432" stroke="#45475a" marker-end="url(#dot)"/>
+<text x="712" y="436" font-size="11.5" fill="#cdd6f4">the shell's screen time database</text>
+<text x="505.0" y="490" font-size="11.5" fill="#9399b2" text-anchor="middle">a feed is sampled only while a client holds a lease on it</text>
+<rect x="30" y="110" width="250" height="92" rx="12" fill="#1e1e2e" stroke="#313244"/>
+<text x="48" y="142" font-size="14" font-weight="600" fill="#cdd6f4">Flux shell</text>
+<text x="48" y="166" font-size="11.5" fill="#9399b2">reads properties and signals</text>
+<text x="48" y="184" font-size="11.5" fill="#9399b2">instead of running scripts on a timer</text>
+<line x1="280" x2="342" y1="156.0" y2="156.0" stroke="#cba6f7" stroke-opacity="0.7" stroke-width="1.5" marker-end="url(#dot)"/>
+<rect x="30" y="234" width="250" height="92" rx="12" fill="#1e1e2e" stroke="#313244"/>
+<text x="48" y="266" font-size="14" font-weight="600" fill="#cdd6f4">Terminal and scripts</text>
+<text x="48" y="290" font-size="11.5" fill="#9399b2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace">flux-core watch network</text>
+<text x="48" y="308" font-size="11.5" fill="#9399b2">print JSON, one object per line</text>
+<line x1="280" x2="342" y1="280.0" y2="280.0" stroke="#cba6f7" stroke-opacity="0.7" stroke-width="1.5" marker-end="url(#dot)"/>
+<rect x="30" y="358" width="250" height="92" rx="12" fill="#1e1e2e" stroke="#313244"/>
+<text x="48" y="390" font-size="14" font-weight="600" fill="#cdd6f4">Apps</text>
+<text x="48" y="414" font-size="11.5" fill="#9399b2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', Menlo, Consolas, monospace">org.freedesktop.ScreenSaver</text>
+<text x="48" y="432" font-size="11.5" fill="#9399b2">served while watch idle runs</text>
+<line x1="280" x2="342" y1="404.0" y2="404.0" stroke="#cba6f7" stroke-opacity="0.7" stroke-width="1.5" marker-end="url(#dot)"/>
+</svg>
