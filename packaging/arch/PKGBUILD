@@ -1,6 +1,6 @@
 # Maintainer: Adrian Rao
 pkgname=flux-core
-pkgver=0.11.1
+pkgver=0.12.0
 pkgrel=1
 pkgdesc='A core of services for the Flux shell'
 arch=('x86_64')
