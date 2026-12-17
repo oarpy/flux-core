@@ -1,6 +1,6 @@
 # Maintainer: Adrian Rao
 pkgname=flux-core
-pkgver=0.12.0
+pkgver=0.1.0
 pkgrel=1
 pkgdesc='A core of services for the Flux shell'
 arch=('x86_64')
@@ -12,8 +12,8 @@ makedepends=('cargo')
 checkdepends=('dbus' 'libnotify')
 options=('!lto')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-# Refresh with `updpkgsums` on every release
-sha256sums=('6a5960415f3ceb4bd4004954910d58011970fac8f60c072e760aeaaa3b28978e')
+# Refresh with `updpkgsums` once the tag is published
+sha256sums=('SKIP')
 
 prepare() {
   cd "$pkgname-$pkgver"
